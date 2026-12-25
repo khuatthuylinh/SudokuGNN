@@ -1,0 +1,2 @@
+sudoku.csv filter=lfs diff=lfs merge=lfs -text
+sudoku_gnn_best.h5 filter=lfs diff=lfs merge=lfs -text
